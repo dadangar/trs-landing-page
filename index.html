@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tulungagung Roblox Society — tempat pemain Roblox Tulungagung bermain, berteman, dan berkembang bersama.">
+<title>TRS — Tulungagung Roblox Society</title>
+<style>
+:root{--bg:#080808;--panel:#11100c;--gold:#ffc400;--gold2:#ffdf55;--muted:#b9b6ad;--line:#4a3900}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f5ef;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(5,5,5,.94);backdrop-filter:blur(12px);border-bottom:1px solid #453600}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em}.brand img{width:58px;height:58px;object-fit:contain}.brand small{display:block;color:#c9c5b8;font-size:10px;letter-spacing:.12em;margin-top:3px}
+.links{display:flex;gap:24px;font-size:13px;color:#ddd}.links a:hover,.gold{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border:1px solid var(--gold);font-weight:800;letter-spacing:.03em;clip-path:polygon(8% 0,100% 0,92% 100%,0 100%);transition:.2s}.nav-cta,.btn.primary{background:var(--gold);color:#090909}.btn.secondary{background:#080808;color:white}.btn:hover{transform:translateY(-2px);box-shadow:0 0 22px #ffc40055}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--gold);background:radial-gradient(ellipse at 72% 35%,#5c3d08 0,transparent 38%),linear-gradient(110deg,#080808 20%,#15100a 60%,#050505)}.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#070707 0%,rgba(7,7,7,.92) 34%,rgba(7,7,7,.18) 72%,rgba(7,7,7,.55) 100%)}
+.hero-inner{position:relative;z-index:1;min-height:520px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:20px;padding-top:40px;padding-bottom:40px}
+.hero-art{position:absolute;right:-7%;top:0;width:66%;height:100%;object-fit:cover;object-position:center;opacity:.28;mix-blend-mode:screen}
+.kicker{color:var(--gold);font-size:13px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.94;margin:18px 0;font-weight:1000;letter-spacing:-.045em;text-transform:uppercase}.hero h1 span{color:var(--gold);text-shadow:0 0 24px #ffc40055}.hero p{max-width:560px;color:#dedbd3;font-size:17px;line-height:1.6}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.crest{display:flex;justify-content:center;align-items:center;position:relative;z-index:2}.crest img{width:min(100%,390px);filter:drop-shadow(0 0 24px #ffbd0080)}
+.stats{border-bottom:1px solid var(--line);background:#0d0c09}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0}.stat{text-align:center;border-right:1px solid #3c3218}.stat:last-child{border:0}.stat b{display:block;color:var(--gold);font-size:22px}.stat span{font-size:12px;color:var(--muted)}
+section{padding:76px 0}.section-title{font-size:clamp(28px,4vw,42px);text-transform:uppercase;margin:0 0 14px;letter-spacing:-.03em}.section-title:before{content:"///";color:var(--gold);font-size:.65em;letter-spacing:.08em;margin-right:14px}.intro{color:var(--muted);line-height:1.7;max-width:700px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-card{border:1px solid #4b3b0b;background:linear-gradient(145deg,#17140c,#090909);padding:28px;box-shadow:12px 12px 0 #211a08}.about-card p{color:#d4d0c6;line-height:1.8}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}.card{padding:25px 18px;border:1px solid #39301a;background:linear-gradient(145deg,#17150f,#0c0b09);min-height:155px}.card .ico{font-size:30px;color:var(--gold)}.card h3{margin:14px 0 8px}.card p{color:var(--muted);font-size:13px;line-height:1.55;margin:0}
+.join{background:linear-gradient(100deg,#1c1605,#080808 70%);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:46px 0}.join-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.join h2{margin:0 0 8px;color:var(--gold);font-size:clamp(25px,4vw,40px);text-transform:uppercase}.join p{margin:0;color:#ddd}
+footer{padding:28px 0;background:#050505;color:#aaa;font-size:12px}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px}.foot-brand{display:flex;align-items:center;gap:10px;color:white;font-weight:800}.foot-brand img{width:42px;height:42px;object-fit:contain}
+@media(max-width:800px){.links{display:none}.hero-inner{grid-template-columns:1fr;min-height:unset;padding:70px 24px}.hero-art{width:100%;opacity:.15}.crest{display:none}.stats-grid{grid-template-columns:1fr;gap:15px}.stat{border:0;border-bottom:1px solid #332b18;padding-bottom:14px}.stat:last-child{border:0}.about-grid{grid-template-columns:1fr;gap:22px}.cards{grid-template-columns:repeat(2,1fr)}.join-inner,.foot{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.wrap{padding:0 18px}.hero h1{font-size:42px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.actions .btn{width:100%}section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><img src="assets/trs-logo.png" alt="Logo TRS"><span>TRS<small>TULUNGAGUNG ROBLOX SOCIETY</small></span></a>
+<div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#activities">Activities</a><a href="#community">Community</a></div>
+<a class="nav-cta" href="#join">JOIN TRS ↗</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><img class="hero-art" src="assets/trs-visual-reference.png" alt="">
+<div class="wrap hero-inner"><div>
+<div class="kicker">Tulungagung Roblox Society</div>
+<h1>Your City.<br>Your Community.<br><span>Your Adventure.</span></h1>
+<p>Tempat pemain Roblox Tulungagung berkumpul, bermain, berteman, dan menciptakan pengalaman seru bersama dalam satu komunitas.</p>
+<div class="actions"><a class="btn primary" href="#join">☻ JOIN OUR COMMUNITY</a><a class="btn secondary" href="#community">▣ KENALI TRS</a></div>
+</div><div class="crest"><img src="assets/trs-logo.png" alt="Lambang Tulungagung Roblox Society"></div></div></section>
+<div class="stats"><div class="wrap stats-grid"><div class="stat"><b>ROBLOX</b><span>Game yang menyatukan kita</span></div><div class="stat"><b>TULUNGAGUNG</b><span>Berawal dari kota kita</span></div><div class="stat"><b>ONE COMMUNITY</b><span>Berteman dan tumbuh bersama</span></div></div></div>
+<section id="about"><div class="wrap about-grid"><div><h2 class="section-title">About TRS</h2><p class="intro">Tulungagung Roblox Society (TRS) adalah komunitas pemain Roblox dari Tulungagung. Kami menjadi ruang untuk bertemu teman baru, bermain bersama, berbagi pengalaman, dan membangun relasi positif melalui Roblox.</p><p class="intro">Lebih dari sekadar game, TRS adalah tentang kebersamaan.</p></div><div class="about-card"><div class="kicker">Dari Tulungagung, untuk Roblox</div><h2>Play Together.<br><span class="gold">Grow Together.</span></h2><p>Temukan teman mabar, ikuti kegiatan komunitas, dan jadi bagian dari perjalanan TRS.</p></div></div></section>
+<section id="activities"><div class="wrap"><h2 class="section-title">Community Activities</h2><p class="intro">Banyak cara untuk terhubung dan seru-seruan bersama member TRS.</p><div class="cards">
+<div class="card"><div class="ico">🎮</div><h3>Mabar Roblox</h3><p>Main bareng dan jelajahi berbagai pengalaman Roblox.</p></div>
+<div class="card"><div class="ico">🏆</div><h3>Event & Kompetisi</h3><p>Ikuti kegiatan komunitas dan tantangan seru.</p></div>
+<div class="card"><div class="ico">👥</div><h3>Community Gathering</h3><p>Kenalan dan mempererat pertemanan sesama member.</p></div>
+<div class="card"><div class="ico">💬</div><h3>Nongkrong Bareng</h3><p>Ngobrol santai, berbagi cerita, dan saling mengenal.</p></div>
+</div></div></section>
+<section id="community"><div class="wrap"><h2 class="section-title">Find Your People</h2><p class="intro">Nggak harus jago main Roblox untuk bergabung. Datang dengan niat baik, saling menghargai, dan ikut membangun suasana komunitas yang nyaman.</p></div></section>
+<div class="join" id="join"><div class="wrap join-inner"><div><h2>Ayo Bergabung Sekarang!</h2><p>Jadilah bagian dari TRS dan rasakan keseruannya bersama kami.</p></div><a class="btn primary" href="https://discord.com/" target="_blank" rel="noopener">JOIN DISCORD ↗</a></div></div>
+</main>
+<footer><div class="wrap foot"><div class="foot-brand"><img src="assets/trs-logo.png" alt=""> TRS · Tulungagung Roblox Society</div><div>“Bersatu dalam Game, Tumbuh dalam Persaudaraan”</div><div>Tulungagung, Jawa Timur</div></div></footer>
+</body></html>
